@@ -1,0 +1,23 @@
+body{
+    background-color: #937F71;
+    margin: 40px;
+}
+a{
+    color: #F2A908;
+    margin: 45px;
+    font-size: 20px;
+    background-color: #44322A;
+}
+a:hover{
+    color: #df5d1d;
+}
+h1{
+    text-align: center;
+    background-color: #44322A;
+    color: #F2A908;
+    line-height: 80px;
+    font-size: 40px;
+}
+h2 {
+    text-align: center;
+}

@@ -1,0 +1,39 @@
+h1{
+    color: crimson;
+    font-size: 45px;
+    text-shadow: 8px 8px 8px #675851;
+    background-color: #44322A;
+    border-radius: 20px;
+
+}
+
+button{
+    background-color: crimson;
+    color: antiquewhite;
+    width: 180px;
+    padding: 10px;
+    margin-left: 40px;
+    border-radius: 10px;
+    font-size: 20px;
+}
+img{
+    width: 400px;
+    height: 300px;
+    border-radius: 15px;
+}
+button:hover{
+    background-color: #675851;
+}
+body{
+    background-color: #937F71;
+    margin: 40px;
+}
+a{
+    color: #F2A908;
+    margin: 8px;
+    font-size: 20px;
+    font-weight: bolder;
+}
+a:hover{
+    color: #df5d1d;
+}

@@ -1,0 +1,52 @@
+form{
+
+    background-color: #FBCAB6;
+    width: 50%;
+    margin: auto;
+    padding: 20px;
+    border-radius: 20px;
+    
+    color: coral;
+    padding: 0;
+    background-image:url(https://images.pexels.com/photos/18091875/pexels-photo-18091875.jpeg);
+    background-size: cover;
+    background-position: center;
+    filter: opacity(100%);
+    font-weight: bolder;
+    z-index: 1;
+}
+legend{
+    font-size: 30px;
+    font-weight: bolder;
+    text-align: center;
+    text-shadow: 4px 4px 8px #63493f;
+}
+input[type=text],input[type=email],input[type=password],input[type=date],input[type=datetime-local],input[type=tel],select,textarea{
+    width: 100%;
+    height: 40px;
+    border-radius: 10px;
+    border: none;
+   padding-left: 10px;
+   margin-top: 10px;
+}
+button{
+       
+    background-color: chocolate;
+    font-size: 20px;
+    font-weight: bolder;
+    margin:20px ;
+    border-radius: 10px;
+    
+   
+}
+.button{
+   
+    display: flex;
+    justify-content: center;
+   
+}
+body{
+    background-image: url("../assets/bg.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}

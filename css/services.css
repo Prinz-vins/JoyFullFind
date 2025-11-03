@@ -1,0 +1,85 @@
+h1{
+    text-align: center;
+    color: rgb(190, 0, 0);
+    font-weight: bolder;
+    font-size: 40px;
+}
+#heading{
+    font-size: 30px;
+    border-radius: 100px;
+}
+.paragraph{
+    font-weight: bold;
+    font-style: italic;
+}
+
+#vip{
+    background-color: #F4D9C2;
+    display: flex;
+    padding: 40px;
+    margin: 30px;
+    border-radius: 20px;
+    
+
+}
+#vip:hover{
+    background-color: antiquewhite;
+}
+#vip img{
+    margin-right: 30px;
+}
+#suprises{
+    background-color: #F4D9C2;
+    display: flex;
+    border-radius: 20px;
+}
+#suprises img{
+    margin-right: 30px;
+    margin-left: 30px;
+    border-radius: 20px;
+    background-color: #F4D9C2;
+
+}
+a{
+    color: #F2A908;
+    margin: 45px;
+    font-size: 20px;
+    
+}
+a:hover{
+    color: #df5d1d;
+}
+body{
+    background-color: #FAF8F3;
+    margin: 20px;
+}
+
+
+.container{
+    background-color: #F4D9C2;
+    display: flex;
+    padding: 50px;
+    margin: 30px;
+    border-radius: 20px; 
+
+}
+.card{
+    margin: 30px;
+}
+.card img{
+    border-radius: 10px;
+    width: 450px;
+    height: 300px;
+}
+#premium{
+    text-align: center;
+    color: #df5d1d;
+    font-size: 25px;
+}
+button{
+    padding: 15px;
+    margin: 20px;
+    background-color: bisque;
+    color: darkslategrey;
+    border-radius: 20px;
+}
