@@ -4,6 +4,7 @@ h1{
     text-shadow: 8px 8px 8px #675851;
     background-color: #44322A;
     border-radius: 20px;
+    font-weight: bolder;
 
 }
 
@@ -27,6 +28,8 @@ button:hover{
 body{
     background-color: #937F71;
     margin: 40px;
+    color: aliceblue;
+    font-weight: bold;
 }
 a{
     color: #F2A908;

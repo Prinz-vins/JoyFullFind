@@ -8,12 +8,11 @@ form{
     
     color: coral;
     padding: 0;
-    background-image:url(https://images.pexels.com/photos/18091875/pexels-photo-18091875.jpeg);
+    background-image: url("../assets/bg3.jpeg");
+    background-repeat: no-repeat;
     background-size: cover;
-    background-position: center;
-    filter: opacity(100%);
     font-weight: bolder;
-    z-index: 1;
+    
 }
 legend{
     font-size: 30px;
@@ -39,14 +38,13 @@ button{
     
    
 }
-.button{
-   
-    display: flex;
-    justify-content: center;
+button{
+  display: block;
+  margin: auto;
    
 }
 body{
-    background-image: url("../assets/bg.jpg");
+    background-image: url("../assets/bg3.jpeg");
     background-repeat: no-repeat;
     background-size: cover;
 }
